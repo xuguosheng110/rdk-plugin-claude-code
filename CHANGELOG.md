@@ -2,6 +2,13 @@
 
 遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 和 [SemVer](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1](https://github.com/xuguosheng110/rdk-plugin-claude-code/releases/tag/v1.0.1) - 2026-12-30
+
+- 限制发现子进程和名称解析时间，改进 Linux USB 直连、串口芯片和权限识别。
+- 保留原串口错误码并提示原因，乱码时给出速率建议。Linux 过滤不可移动盘和属性不明的介质。
+- 移除与四份技能同名的命令副本，保留原斜杠调用名，修复重复展示。
+- Linux Claude Code 2.1.296 验证目录、插件与市场清单、本地安装、四个技能、双 MCP 连接及 PreToolUse 注册。按清单单独调用入口和 Hook，未做模型对话。
+
 ## [1.0.0](https://github.com/xuguosheng110/rdk-plugin-claude-code/releases/tag/v1.0.0) - 2026-12-30
 
 ### 新增
